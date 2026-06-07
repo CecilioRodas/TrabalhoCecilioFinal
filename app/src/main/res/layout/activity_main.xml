@@ -1,0 +1,149 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:orientation="vertical"
+    tools:context=".MainActivity"
+    android:padding="12dp">
+
+    <TextView
+        android:id="@+id/txtJogador1"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Jogador 1: 0"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="4dp" />
+
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginBottom="18dp">
+
+        <Button
+            android:id="@+id/btnJ1Mais1"
+            android:layout_width="55dp"
+            android:layout_height="45dp"
+            android:text="@string/_1"
+            android:textSize="12sp"
+            android:onClick="btnJ1Mais1OnClick" />
+
+        <Button
+            android:id="@+id/btnJ1Mais3"
+            android:layout_width="55dp"
+            android:layout_height="45dp"
+            android:text="@string/_3"
+            android:textSize="12sp"
+            android:onClick="btnJ1Mais3OnClick" />
+
+        <Button
+            android:id="@+id/btnJ1Mais6"
+            android:layout_width="55dp"
+            android:layout_height="45dp"
+            android:text="@string/_6"
+            android:textSize="12sp"
+            android:onClick="btnJ1Mais6OnClick" />
+
+        <Button
+            android:id="@+id/btnJ1Mais9"
+            android:layout_width="55dp"
+            android:layout_height="45dp"
+            android:text="+9"
+            android:textSize="12sp"
+            android:onClick="btnJ1Mais9OnClick" />
+
+        <Button
+            android:id="@+id/btnJ1Mais12"
+            android:layout_width="60dp"
+            android:layout_height="45dp"
+            android:text="+12"
+            android:textSize="12sp"
+            android:onClick="btnJ1Mais12OnClick" />
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/txtJogador2"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Jogador 2: 0"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="4dp" />
+
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginBottom="18dp">
+
+        <Button
+            android:id="@+id/btnJ2Mais1"
+            android:layout_width="55dp"
+            android:layout_height="45dp"
+            android:text="+1"
+            android:textSize="12sp"
+            android:onClick="btnJ2Mais1OnClick" />
+
+        <Button
+            android:id="@+id/btnJ2Mais3"
+            android:layout_width="55dp"
+            android:layout_height="45dp"
+            android:text="+3"
+            android:textSize="12sp"
+            android:onClick="btnJ2Mais3OnClick" />
+
+        <Button
+            android:id="@+id/btnJ2Mais6"
+            android:layout_width="55dp"
+            android:layout_height="45dp"
+            android:text="+6"
+            android:textSize="12sp"
+            android:onClick="btnJ2Mais6OnClick" />
+
+        <Button
+            android:id="@+id/btnJ2Mais9"
+            android:layout_width="55dp"
+            android:layout_height="45dp"
+            android:text="@string/_9"
+            android:textSize="12sp"
+            android:onClick="btnJ2Mais9OnClick" />
+
+        <Button
+            android:id="@+id/btnJ2Mais12"
+            android:layout_width="60dp"
+            android:layout_height="45dp"
+            android:text="@string/_12"
+            android:textSize="12sp"
+            android:onClick="btnJ2Mais12OnClick" />
+    </LinearLayout>
+
+    <Button
+        android:id="@+id/btnHistorico"
+        android:layout_width="130dp"
+        android:layout_height="45dp"
+        android:text="@string/hist_de_jogadas"
+        android:textSize="11sp"
+        android:layout_marginBottom="8dp"
+        android:onClick="btnHistoricoOnClick" />
+
+    <Button
+        android:id="@+id/btnZerarHistorico"
+        android:layout_width="130dp"
+        android:layout_height="45dp"
+        android:text="@string/zerar_hist_rico"
+        android:textSize="11sp"
+        android:layout_marginBottom="8dp"
+        android:onClick="btnZerarHistoricoOnClick" />
+
+    <Button
+        android:id="@+id/btnInformarNomes"
+        android:layout_width="130dp"
+        android:layout_height="45dp"
+        android:text="@string/inf_nomes"
+        android:textSize="11sp"
+        android:onClick="btnInformarNomesOnClick" />
+
+</LinearLayout>

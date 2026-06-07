@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">TrabalhoCecilio</string>
+    <string name="zerar_hist_rico">Zerar Histórico</string>
+    <string name="inf_nomes">Inf. Nomes</string>
+    <string name="hist_de_jogadas">Hist. de Jogadas</string>
+    <string name="_12">+12</string>
+    <string name="_9">+9</string>
+    <string name="jogador_2_0">Jogador 2: 0</string>
+    <string name="jogador_1_0">Jogador 1: 0</string>
+    <string name="voltar">Voltar</string>
+    <string name="hist_rico_de_jogadas">Histórico de Jogadas</string>
+    <string name="_1">+1</string>
+    <string name="_3">+3</string>
+    <string name="_6">+6</string>
+</resources>
